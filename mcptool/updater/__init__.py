@@ -1,0 +1,1 @@
+from mcptool.updater.check import UpdaterCheck
